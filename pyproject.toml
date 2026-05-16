@@ -1,0 +1,13 @@
+[project]
+name = "aws-sam"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "aws-sam-cli>=1.160.1",
+    "cfn-lint>=1.51.0",
+]

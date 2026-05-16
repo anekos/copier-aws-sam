@@ -1,0 +1,12 @@
+STACK_NAME = {{ stack_name }}
+
+.PHONY: deploy
+deploy:
+	uv run sam deploy \
+		--stack-name {{ stack_name }} \
+		--capabilities CAPABILITY_IAM CAPABILITY_AUTO_EXPAND
+
+.PHONY: delete
+delete:
+	echo "Deleting stack {{ stack_name }}..."
+	uv run sam delete

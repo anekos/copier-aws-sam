@@ -1,0 +1,11 @@
+project_name:
+  type: str
+  help: What is your project name?
+
+stack_name:
+  type: str
+  default: '{{ project_name }}'
+
+_tasks:
+  - command: 'uv sync'
+  - command: 'git init .'
